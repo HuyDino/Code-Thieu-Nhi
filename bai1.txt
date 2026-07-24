@@ -1,0 +1,7 @@
+10 2
+5
+ADD An
+ADD Bi
+CHECK An
+CHECK Ba
+CHECK Ta
